@@ -1,6 +1,6 @@
 # VaaniSetu
 
-**Speak. Verify. Resolve.**
+Speak. Verify. Resolve.
 
 **One Civic Problem. One Ticket. Multiple Citizen Voices.**
 
