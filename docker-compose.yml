@@ -1,0 +1,28 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      VAANISETU_AI_PROVIDER: "${VAANISETU_AI_PROVIDER:-sarvam}"
+      SARVAM_API_KEY: "${SARVAM_API_KEY:-}"
+      VAANISETU_CLUSTER_SEMANTICS: "${VAANISETU_CLUSTER_SEMANTICS:-off}"
+      VAANISETU_CLUSTER_RADIUS_M: "${VAANISETU_CLUSTER_RADIUS_M:-180}"
+      VAANISETU_CLUSTER_WINDOW_DAYS: "${VAANISETU_CLUSTER_WINDOW_DAYS:-30}"
+      VAANISETU_CLUSTER_LEXICAL_THRESHOLD: "${VAANISETU_CLUSTER_LEXICAL_THRESHOLD:-0.52}"
+      GEOAPIFY_API_KEY: "${GEOAPIFY_API_KEY:-}"
+      VAANISETU_VISION_PROVIDER: "${VAANISETU_VISION_PROVIDER:-off}"
+      GEMINI_API_KEY: "${GEMINI_API_KEY:-}"
+      VAANISETU_DEMO_AUDIO_ACCESS_CODE: "${VAANISETU_DEMO_AUDIO_ACCESS_CODE:-}"
+      VAANISETU_EVALUATION_UPLOADS: "${VAANISETU_EVALUATION_UPLOADS:-1}"
+    volumes:
+      - vaanisetu-data:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  vaanisetu-data:

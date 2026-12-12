@@ -1,0 +1,12 @@
+[
+  {"id":"telugu-digit-pole","category":"Streetlights","address":"Sparrow Clinic, Nectar Avenue","a":"The streetlight at pole 16 outside Sparrow Clinic is broken.","b":"స్ట్రీట్ లైట్ పోల్ ౧౬ స్పారో క్లినిక్ దగ్గర వెలగడం లేదు.","translation":"Pole ౧౬ street lamp outside Sparrow Clinic is unlit.","same":true},
+  {"id":"east-west-carriageways","category":"Roads","address":"Anjaneya Library, Coral Avenue","a":"Deep pothole on the eastbound side of Coral Avenue beside Anjaneya Library.","b":"Deep pothole on the westbound side of Coral Avenue beside Anjaneya Library.","same":false},
+  {"id":"pipe-number-disagrees","category":"Water supply","address":"Neem Civic Hall, Apricot Road","a":"Water is leaking at Neem Civic Hall from pipe 24.","b":"At Neem Civic Hall, pipe 25 is leaking water.","same":false},
+  {"id":"same-asset-paraphrase","category":"Water supply","address":"Kaveri Science Centre, Lilac Avenue","a":"Water is leaking from valve 23 and flooding the footpath outside Kaveri Science Centre.","b":"Valve number 23 ruptured, spraying potable water beside Kaveri Science Centre.","same":true},
+  {"id":"generic-unmarked-two-assets","category":"Water supply","address":"Orchid Library, Marigold Road","a":"A pipe is leaking by Orchid Library.","b":"A pipe is leaking by Orchid Library.","same":false},
+  {"id":"separate-sanitation-sites","category":"Sanitation","address":"Iris Market, Amaranth Street","otherAddress":"Lotus Medical Centre, Pine Junction","a":"A rubbish pile has built up outside Iris Market.","b":"A rubbish pile has built up outside Lotus Medical Centre.","same":false},
+  {"id":"same-labelled-pothole-no-pin","category":"Roads","address":"Jackfruit Courtyard Gate 4, Terra Lane","a":"At gate 4 of Jackfruit Courtyard there is a pothole.","b":"A pothole opened outside gate 4 of Jackfruit Courtyard.","noPin":true,"same":true},
+  {"id":"same-identified-bins","category":"Sanitation","address":"Maple Reading Room, Willow Road","a":"Bin 32 beside Maple Reading Room has overflowing rubbish.","b":"Garbage from bin 32 is spilling outside Maple Reading Room.","same":true},
+  {"id":"resolved-case-recurs","category":"Drainage","address":"Banyan Market Gate 11, River Lane","a":"Storm drain 8 has overflowed by Banyan Market.","b":"Storm drain 8 has overflowed by Banyan Market.","resolved":true,"same":false},
+  {"id":"too-far-apart","category":"Electricity","address":"Surekha Arcade, Sunflower Road","a":"Service pole 16 lost supply at Surekha Arcade.","b":"Service pole 16 lost supply at Surekha Arcade.","offset":0.004,"same":false}
+]
