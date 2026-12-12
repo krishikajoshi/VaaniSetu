@@ -24,6 +24,7 @@ export default function Home() {
             <a href="#how-it-works" className="button button-outline button-large">See how it works</a>
           </div>
           <p className="hero-footnote">Use fictional details to try the full reporting and repair workflow.</p>
+          <p className="hero-footnote">Proudly built by Team Breaking Bad | Scaler School of Technology</p>
         </div>
         <figure className="hero-figure">
           <Image className="hero-photo" src="/neighborhood-voice.jpg" width={1440} height={960}
